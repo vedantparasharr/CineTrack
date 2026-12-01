@@ -10,7 +10,7 @@ CineTrack is a React + Vite movie discovery app powered by The Movie Database (T
 - Open a movie details page with metadata, genres, runtime, and tagline.
 - Navigate with React Router.
 
-## Features
+## Features 
 
 - Debounced search using `react-use` (`useDebounce`).
 - API layer with Axios and reusable TMDB request helpers.
